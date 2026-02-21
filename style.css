@@ -1,0 +1,63 @@
+/* BUTTON CONTAINER */
+.overlay h4{
+color:#00ccff;
+margin-bottom:10px;
+font-weight:600;
+letter-spacing:1px;
+}
+
+/* SPACE BUTTON STYLE */
+.overlay button{
+
+background: linear-gradient(145deg, rgba(0,204,255,0.2), rgba(0,102,255,0.4));
+
+border: 1px solid rgba(0,204,255,0.5);
+
+color: white;
+
+padding: 10px 18px;
+
+margin: 5px;
+
+border-radius: 10px;
+
+cursor: pointer;
+
+font-size: 14px;
+
+font-weight: bold;
+
+backdrop-filter: blur(10px);
+
+transition: all 0.3s ease;
+
+box-shadow: 
+0 0 10px rgba(0,204,255,0.3),
+inset 0 0 5px rgba(0,204,255,0.3);
+
+}
+
+
+/* HOVER EFFECT */
+.overlay button:hover{
+
+background: linear-gradient(145deg, rgba(0,204,255,0.5), rgba(0,102,255,0.8));
+
+transform: scale(1.08);
+
+box-shadow:
+0 0 20px rgba(0,204,255,0.8),
+0 0 40px rgba(0,204,255,0.4);
+
+}
+
+
+/* CLICK EFFECT */
+.overlay button:active{
+
+transform: scale(0.95);
+
+box-shadow:
+0 0 10px rgba(0,204,255,0.6);
+
+}
